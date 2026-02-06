@@ -15,4 +15,9 @@ public class Arithmetic_Operations {
       public double add2(double a, double b){
         return a+b;
 }
+      
+      public double subtract(double a, double b){
+        return a-b;
+}
+      
 }
